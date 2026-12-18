@@ -10,3 +10,6 @@ app/
 
 # Old manual backups (git history replaces these)
 snapshots/
+
+# Release zips (upload to GitHub Releases, not git)
+release/
