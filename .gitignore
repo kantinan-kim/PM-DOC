@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# PyInstaller output (rebuild with build.bat)
+build/
+dist/
+app/
+
+# Old manual backups (git history replaces these)
+snapshots/

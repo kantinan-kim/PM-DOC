@@ -1,0 +1,164 @@
+{
+ "HQ/HQ-FW": [
+  "Dashboard.png",
+  "Interface.png"
+ ],
+ "HQ/HQ-FAZ": [
+  "Dashboard.png"
+ ],
+ "HQ/HQ-CSW-P": [
+  "Overview.png"
+ ],
+ "HQ/HQ-CSW-S": [
+  "Overview.png"
+ ],
+ "HQ/HQ-SW01-POE-Server": [
+  "Overview.png"
+ ],
+ "HQ/HQ-SW02-Server": [
+  "Dashboard.png"
+ ],
+ "HQ/HQ-SW03-F29-Sales": [
+  "Dashboard.png"
+ ],
+ "HQ/HQ-SW04-F29-Account": [
+  "Dashboard.png"
+ ],
+ "HQ/HQ-SW05-F30": [
+  "Dashboard.png"
+ ],
+ "HQ/HQ-SW06-F28": [
+  "Dashboard.png"
+ ],
+ "HQ/HQ-SW07-F27": [
+  "Dashboard.png"
+ ],
+ "HQ/HQ-SW08-FG-Showroom": [
+  "Dashboard.png"
+ ],
+ "HQ/HPE Aruba networking": [
+  "Overview.png",
+  "Access Point.png"
+ ],
+ "HQ/TP-Link Pharos CPE220": [
+  "Status.png"
+ ],
+ "U1/U1-FW": [
+  "Dashboard.png",
+  "Interface.png"
+ ],
+ "U1/U1-CSW": [
+  "Overview.png"
+ ],
+ "U1/U1-SW01-Server": [
+  "SW-01.png"
+ ],
+ "U1/U1-SW02-Server": [
+  "LAN Setting.png"
+ ],
+ "U1/U1-SW03-Facescan": [
+  "Dashboard.png"
+ ],
+ "U1/U1-SW04-Warehouse": [
+  "Dashboard.png"
+ ],
+ "U1/U1-SW07-Plant-5": [
+  "Overview.png"
+ ],
+ "U1/U1-SW09-Pilot-Plant": [
+  "Pilot Plant.png"
+ ],
+ "U1/U1-SW10-Plant-4": [
+  "Overview.png"
+ ],
+ "U2/U2-FW": [
+  "Status.png",
+  "Interface.png"
+ ],
+ "U2/U2-CSW": [
+  "Overview.png"
+ ],
+ "U2/U2-SW01-Server": [
+  "Dashboard.png"
+ ],
+ "U2/U2-SW02-Plant1-QC": [
+  "Dashboard.png"
+ ],
+ "U2/U2-SW03-HR": [
+  "Dashboard.png"
+ ],
+ "U2/U2-SW04-Engineer": [
+  "Dashboard.png"
+ ],
+ "U2/U2-SW05-Warehouse": [
+  "Dashboard.png"
+ ],
+ "U2/U2-SW06-Guardhouse": [
+  "Dashboard.png"
+ ],
+ "U2/U2-SW07-QMS": [
+  "Dashboard.png"
+ ],
+ "U2/HPE Aruba Networking": [
+  "Overview.png",
+  "Access Point.png"
+ ],
+ "TTC/TTC-FW": [
+  "Status.png",
+  "Interface.png"
+ ],
+ "TTC/TTC-CSW": [
+  "Overview.png"
+ ],
+ "TTC/TTC-SW01-Warehouse": [
+  "Dashboard.png"
+ ],
+ "TTC/TTC-SW02-Server-Room": [
+  "Dashboard.png"
+ ],
+ "TTC/TTC-SW03-IT": [
+  "Dashboard.png"
+ ],
+ "TTC/TTC-SW04-Store": [
+  "Dashboard.png"
+ ],
+ "TTC/TTC-SW05-F1-HR": [
+  "Dashboard.png"
+ ],
+ "TTC/TTC-SW06-F1-Account": [
+  "Dashboard.png"
+ ],
+ "TTC/TTC-SW07-F1-Engineer": [
+  "Dashboard.png"
+ ],
+ "TTC/TTC-SW08-FaceScan": [
+  "Dashboard.png"
+ ],
+ "TTC/TTC-SW09-F1-QP-Safety": [
+  "Dashboard.png"
+ ],
+ "TTC/TTC-SW10-F1-Technical": [
+  "Dashboard.png"
+ ],
+ "TTC/TTC-SW11-F1-Designer": [
+  "Dashboard.png"
+ ],
+ "TTC/HPE Aruba networking": [
+  "Overview.png",
+  "Access Point.png"
+ ],
+ "Hardware/SE-FW": [
+  "5.png",
+  "3.png",
+  "1.png",
+  "2.png"
+ ],
+ "Hardware/ESXI-03": [
+  "1.png",
+  "6.Storage.png",
+  "2.vm.png"
+ ],
+ "Software/Sangfor Endpoint Secure": [
+  "1.png"
+ ]
+}
